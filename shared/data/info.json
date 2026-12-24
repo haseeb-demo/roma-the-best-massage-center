@@ -1,0 +1,209 @@
+{
+  "longitude": 72.968437,
+  "input_id": "6a1218be-2337-465a-b9ed-01fe718fdbc4",
+  "link": "https://www.google.com/maps/place/Roma+-+The+Best+Massage+Center/data=!4m7!3m6!1s0x38dfbd532b208dbb:0xcd20004f11330dc7!8m2!3d33.701037!4d72.968437!16s%2Fg%2F11v9yr_8c2!19sChIJu40gK1O93zgRxw0zEU8AIM0?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "14780814316620942791",
+  "title": "Roma - The Best Massage Center",
+  "categories": [
+    "Massage spa"
+  ],
+  "category": "Massage spa",
+  "address": "Markaz, Northern Strip FECHS E 11/2 E-11, Islamabad, 46000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 304 8222506",
+  "plus_code": "PX29+C9 Islamabad, Pakistan",
+  "review_count": 42,
+  "review_rating": 4.5,
+  "reviews_per_rating": {
+    "1": 4,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 36
+  },
+  "latitude": 33.701037,
+  "longtitude": 72.968437,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WikUq_m2_xC5ZOsZGQXK7nyzw8EQeDIFdLNSL9cL5iIyhfWmZ7pDubRXAgwFp24o_Neh4V5eDH51qI_8urBSdVlY7hWlStQ-Dx6t_dip_mUIM7BGa2a-rv_U5L8hfR17xMDiuc08YiG8iU7=w408-h272-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x38dfbd532b208dbb:0xcd20004f11330dc7",
+  "street_view_url": "",
+  "place_id": "ChIJu40gK1O93zgRxw0zEU8AIM0",
+  "images": [],
+  "reservations": null,
+  "order_online": [
+    {
+      "link": "https://wa.me/923048222506",
+      "source": "wa.me"
+    }
+  ],
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "108736689876703651019",
+    "name": "Roma - The Best Massage Center (Owner)",
+    "link": "https://www.google.com/maps/contrib/108736689876703651019"
+  },
+  "complete_address": {
+    "borough": "Northern Strip FECHS E 11/2 E-11",
+    "street": "Markaz",
+    "city": "Islamabad",
+    "postal_code": "46000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible restroom",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Awais Nazir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUtAlAJOEzk9Y0gyY8Y4L6sgTPZimFwU5KZql7n6IF12NUmTcRURg=s120-c-rp-mo-ba12-br100",
+      "Rating": 1,
+      "Description": "They will charge you for 1 hour but will give you 20 minutes of service only.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pOWFZWVnFPRFUwTmtKVWIyVmFSWE0xWDIxRWVVRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 1,
+      "author_url": "https://www.google.com/maps/contrib/110048382383948061963/reviews?hl=en-US",
+      "posted_at_unix_micros": 1794679255214518,
+      "updated_at_unix_micros": 1794679255214518,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "They will charge you for 1 hour but will give you 20 minutes of service only.",
+      "text_translated": "",
+      "published_at": "2026-11-14T18:00:55.214518Z"
+    },
+    {
+      "Name": "Rawal Jarwar",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKD_5r8ZVGnJqpuB1Cdf3W3FJfxLwK4eVp6eX97VmFHMADhKA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "i had a fantastic experience every was well organised and the quality exceeded my expectation the staff was attractive knowledge able and made sure all my needs were meet i appreciate the attention two detail highly recommended",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQzMFBfcG1BRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/104952842063136812697/reviews?hl=en-US",
+      "posted_at_unix_micros": 1731323249230148,
+      "updated_at_unix_micros": 1731323249230148,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "i had a fantastic experience every was well organised and the quality exceeded my expectation the staff was attractive knowledge able and made sure all my needs were meet i appreciate the attention two detail highly recommended",
+      "text_translated": "",
+      "published_at": "2024-11-11T11:07:29.230148Z"
+    },
+    {
+      "Name": "Fakhar Bokhari",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVla0bJsgiecg_MCILb3yLx6olhXrzHAX75VZcjddLZQ73EjAs=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Roma is the best massage center in islamabad , i’ve visited till date. They are consist of good and new professional staff. Their ambience was really good.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNQanFXYVNBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107527699851611145692/reviews?hl=en-US",
+      "posted_at_unix_micros": 1732445269366365,
+      "updated_at_unix_micros": 1732445269366365,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Roma is the best massage center in islamabad , i’ve visited till date. They are consist of good and new professional staff. Their ambience was really good.",
+      "text_translated": "",
+      "published_at": "2024-11-24T10:47:49.366365Z"
+    },
+    {
+      "Name": "Khawaja Manan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocINvCSXXTrIgy3aRaLJp33fVvZlxW9ZzupAybfY0RAYDc0Q7w=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I love this spa Ita awesome very nice service I like this one service",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR2M0tYaVl3EAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107067825788756109442/reviews?hl=en-US",
+      "posted_at_unix_micros": 1734528548787801,
+      "updated_at_unix_micros": 1734528548787801,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I love this spa Ita awesome very nice service I like this one service",
+      "text_translated": "",
+      "published_at": "2024-12-18T13:29:08.787801Z"
+    },
+    {
+      "Name": "Kh Manan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJ__Qo2RxEKd_ew-aDkqRK-hlxiMdQokyEMvAhMultzQmgIFg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Roma massge Center I like this one service it's best service islmadbad thank u roma massge Center",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUR2M05QdDN3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/106341838911389676605/reviews?hl=en-US",
+      "posted_at_unix_micros": 1734529576425682,
+      "updated_at_unix_micros": 1734529576425682,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Roma massge Center I like this one service it's best service islmadbad thank u roma massge Center",
+      "text_translated": "",
+      "published_at": "2024-12-18T13:46:16.425682Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
